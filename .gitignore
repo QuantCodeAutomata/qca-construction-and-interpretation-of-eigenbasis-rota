@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+*.csv
+*.parquet
+*.zarr
+*.npy
+*.npz
+*.h5
+*.hdf5
+.DS_Store
+*.log
+*.tmp
+/data/raw/
+/data/cache/
+
+# Allow computed experiment results in results/
+!results/*.csv
+!results/*.md
+!results/*.png
